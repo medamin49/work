@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oasis Travel Reservation</title>
+</head>
+<style>
+<body>
+/* Style global de la page */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #f0f8ff, #d6eaf8);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Titre principal */
+h2 {
+  text-align: center;
+  color: #0b5fa5;
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Texte d’introduction */
+p {
+  text-align: center;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Conteneur du formulaire */
+form {
+  width: 60%;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Labels et champs */
+label {
+  display: inline-block;
+  width: 150px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  border-color: #0b5fa5;
+  outline: none;
+}
+
+/* Espacement entre lignes */
+br {
+  line-height: 1.8;
+}
+
+/* Radio & Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+/* Bouton Submit */
+input[type="submit"] {
+  background-color: #0b5fa5;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  display: block;
+  margin: 20px auto;
+  transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #084b83;
+}
+
+/* Zone de texte */
+textarea {
+  resize: none;
+}
+
+/* Responsivité pour mobile */
+@media screen and (max-width: 768px) {
+  form {
+    width: 90%;
+  }
+  label {
+    display: block;
+    width: 100%;
+  }
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+  }
+}
+</style>
+    <h2><strong><center>Travel Reservation</center></strong></h2>
+    <p>Fill out the form below to book with Oasis Travel Agency</p>
+
+    <label>Civility:</label><br>
+    <input type="radio" name="civility" value="Mr" id="mr">
+    <label for="mr">Mr</label>
+
+    <input type="radio" name="civility" value="Mrs" id="mrs">
+    <label for="mrs">Mrs</label>
+    <br><br>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="example@mail.com" required><br><br>
+
+    <label for="commentaire">Commentaire:</label><br>
+    <textarea id="commentaire" name="commentaire" rows="3" cols="30" placeholder="Ajouter un commentaire"></textarea><br><br>
+
+    <label>Hotel Level:</label><br>
+    <input type="radio" name="niveau" value="2 Stars" id="2s">
+    <label for="2s">2 Stars</label>
+
+    <input type="radio" name="niveau" value="3 Stars" id="3s">
+    <label for="3s">3 Stars</label>
+
+    <input type="radio" name="niveau" value="4 Stars" id="4s">
+    <label for="4s">4 Stars</label>
+
+    <input type="radio" name="niveau" value="5 Stars" id="5s">
+    <label for="5s">5 Stars</label>
+    <br><br>
+
+    <input type="checkbox" id="confirm" name="confirm" value="confirmed">
+    <label for="confirm">I confirm my reservation</label><br><br>
+
+    <input type="submit" value="Submit">
+</body>
+</html>
+	
+	
+     	

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>structure tableaux et formulaire </title>
+</head>
+<style>
+<body>
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #0d47a1;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 2px #90caf9;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #1976d2;
+  color: #fff;
+  padding: 15px;
+  font-size: 18px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  vertical-align: middle;
+}
+
+img {
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.1);
+}
+
+
+p {
+  color: #2e7d32;
+  margin: 5px 0;
+  line-height: 1.5;
+}
+
+
+video {
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+audio {
+  margin-top: 10px;
+}
+
+tr:hover {
+  background-color: #e3f2fd;
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+  table, tr, td, th {
+    display: block;
+    width: 100%;
+  }
+  td {
+    text-align: left;
+    border: none;
+    border-bottom: 1px solid #ccc;
+  }
+}
+</style>
+    <h1 style="color:blue;"><center><strong>Structure  Tableaux et Formulaire</strong></center></h1>
+    <table border="1" width="100%" cellspacing="0" cellpadding="9">
+        <tr>
+            <th>Image</th>		
+	        <th>Presentation</th>
+			<th>Video</th>
+		</tr>
+		<tr>
+		    <td><img src="cat.jpg" width="100px"</td>
+		    <td>
+		    <P style="color:gree"><strong>Salon des nouvelles technologies</strong></p>
+			<p style="color:green">l'evennoment annuel dédié à l'innovation numérique.Vous découvriez les dériniers tendences de la robotique,de l'IA et du Web 5.0</p>
+		    </td>
+			<td>
+			    <video width="400" controls>
+                <source src="img/mov_bbb.mp4" type="video/mp4">
+                <source src="img/mov_bbb.ogg" type="video/ogg">
+                </video>
+			</td>
+		</tr>
+		<tr>
+		    <th colspan="3"><center>
+			    <audio controls>
+                <source src="horse.ogg" type="audio/ogg">
+                <source src="horse.mp3" type="audio/mpeg">
+                </audio>
+			</center></th>
+		</tr>

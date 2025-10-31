@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>document</title>
+</head>
+<style>
+<body>
+h2 {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-size: 2em;
+  text-align: center;
+  color: #0D47A1;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  transition: all 0.3s ease;
+}
+h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #42a5f5, #1976d2);
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+h2:hover {
+  color: #1565C0;
+  transform: scale(1.05);
+}
+
+h2:hover::after {
+  width: 120px;
+}
+h2 {
+    color:bleu
+}
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb, #90caf9);
+      /* dégradé professionnel bleu clair */
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    fieldset {
+      width: 60%;
+      margin: 50px auto;
+      border: 2px solid #1976D2;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.9); /* blanc transparent un peu */
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      padding: 25px 40px;
+      backdrop-filter: blur(4px); /* effet vitre léger */
+    }
+
+    legend {
+      font-size: 1.7em;
+      font-weight: bold;
+      color: #1565C0;
+      text-align: center;
+      padding: 0 10px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    td {
+      padding: 10px;
+      vertical-align: top;
+    }
+
+    td:first-child {
+      font-weight: 600;
+      color: #0D47A1;
+      width: 30%;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 95%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      transition: 0.3s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #1976D2;
+      box-shadow: 0 0 6px rgba(25, 118, 210, 0.4);
+      outline: none;
+    }
+
+    textarea {
+      height: 70px;
+      resize: vertical;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 5px;
+      accent-color: #1976D2; /* couleur des cases */
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    /* ===== BOUTONS ===== */
+    input[type="submit"],
+    input[type="reset"] {
+      background-color: #1976D2;
+      border: none;
+      color: white;
+      padding: 10px 25px;
+      margin: 15px 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(25, 118, 210, 0.3);
+    }
+
+    input[type="reset"] {
+      background-color: #9E9E9E;
+      box-shadow: 0 4px 10px rgba(158, 158, 158, 0.3);
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0D47A1;
+      transform: translateY(-2px);
+    }
+
+    input[type="reset"]:hover {
+      background-color: #616161;
+      transform: translateY(-2px);
+    }
+  </style>
+
+
+<fieldset>
+<h2><center>Inscription de participants</center></h2>
+<table border="1" width="75%"><center>
+    <tr>
+	    <td> <label for="nom">Nom </label></td>
+		<td><input type="text" id="nom" name="nom"></td>
+	</tr>
+    <tr>
+	    <td><label for ="prenom">Prenom</label></td>
+		<td><input type="text" id="prenom" name="prenom"></td>
+	</tr>
+    <tr>
+	    <td><label for ="email">Email</label></td>
+		<td><input type="email" id="email" name="email"></td>
+	</tr>
+    <tr>
+	    <td><label for="date">Date de naissence</label></td>
+		<td><input type="date" id="date" name="date de naissence"></td>
+	</tr>
+    <tr>
+	    <td>Sexe</td>
+        <td>
+          <input type="radio" name="sexe" value="homme"> Homme
+          <input type="radio" name="sexe" value="femme"> Femme
+        </td>
+	</tr>
+	      <tr>
+        <td>Catégorie</td>
+        <td>
+          <select name="categorie">
+            <option>--Sélectionner--</option>
+            <option value="junior">Junior</option>
+            <option value="senior">Senior</option>
+            <option value="veteran">Vétéran</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Sports</td>
+        <td>
+          <input type="checkbox" name="sport" value="football"> Football<br>
+          <input type="checkbox" name="sport" value="basketball"> Basketball<br>
+          <input type="checkbox" name="sport" value="tennis"> Tennis<br>
+          <input type="checkbox" name="sport" value="natation"> Natation
+        </td>
+      </tr>
+      <tr>
+        <td>Niveau</td>
+        <td>
+          <input type="radio" name="niveau" value="debutant"> Débutant
+          <input type="radio" name="niveau" value="intermediaire"> Intermédiaire
+          <input type="radio" name="niveau" value="avance"> Avancé
+        </td>
+      </tr>
+      <tr>
+        <td>Remarques</td>
+        <td><textarea name="remarques"></textarea></td>
+      </tr>
+      <tr>
+        <td colspan="2" class="center">
+          <input type="submit" value="S'inscrire">
+          <input type="reset" value="Annuler">
+        </td>
+      </tr>
+    </table>
+     

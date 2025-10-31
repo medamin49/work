@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>document</title>
+</head>
+<style>
+<body>
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+form, fieldset {
+  background-color: #ffffff;
+  border: 2px solid #2196f3;
+  border-radius: 10px;
+  padding: 20px 30px;
+  margin-bottom: 15px;
+  width: 400px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  align-center;
+}
+
+legend, h2 {
+  color: #1976d2;
+  font-weight: bold;
+  text-align: center;
+}
+
+label {
+  display: inline-block;
+  width: 160px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  width: 95%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #90caf9;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.4);
+}
+
+input[type="submit"],
+input[type="reset"] {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: #0d47a1;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.center {
+  text-align: center;
+}
+</style>
+    <fieldset>
+	<h2> Formulaire de commande en ligne </h2>
+	<label for="nom" >Nom:</label>
+	<input type="text" "nom" id="nom" name="nom" required><br>
+	<label for="prenom" >Prenom:</label>
+	<input type="text" id="prenom" name="prenom" required><br>
+	<label for="email" >Email:</label>
+	<input type="email" id="email" name="email" placeholder="exmple@mail.com" required><br>
+    <label for="date">Date de livraison souhaitée:</label><br>
+    <input type="date" id="date" name="date"><br>
+    </fieldset><br>
+    <fieldset>
+        <legend>Commande</legend>
+	<label for="produit">Produit:</label>
+	<select id="produit" name="produit">
+	    <option>--choisir un produit--</option>
+		<option value="p1">Produit 1</option>
+		<option value="p2">Produit 2</option>
+	</select><br>
+	<label for="quantite">Quantité</label>
+	<input type="number" id="quantite" name="quantite" min="1" value="1"><br>
+    </fieldset><br>
+	<fieldset><center>
+	    <legend>Mode de paiement:</legend>
+		<input type="radio" id="carte" name="paiement" value="carte">
+		<label for="carte">Carte bancaire</label>
+		<input type="radio" id="paypal" name="paiement" value="paypal">
+		<label for="paypal">PayPal</label>
+		<input type="radio" id="livraison" name="paiement" value="livraison">
+		<label for="livraison">Paiement à la livraison</label>
+	</center></fieldset><br>
+    <fieldset>
+        <legend>Options de livraison</legend>
+        <input type="checkbox" id="rapide" name="livraison" value="rapide">		
+		<label for="rapide">Livraison rapide</label><br>
+		<input type="checkbox" id="assurence" name="livraison" value="assurence">		
+		<label for="assurence">Assurence à colis </label>
+	</fieldset><br>
+	<label for="commentaire">Commentaire:</label><br>
+	<textarea id="commentaire" name="commentaire" rows="3" cols="30" placeholder="Ajouter un commentaire"></textarea><br>
+	<input type="submit" value="Valider le commende">
+	</fieldset>
+</body>	
